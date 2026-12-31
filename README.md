@@ -16,7 +16,7 @@
 
 ## Hi, I'm Dheeraj
 
-I'm a web developer from Indore who likes building both the interface and the logic behind it — from responsive React frontends to Express APIs and databases. I work with **Java, JavaScript, React, Node.js, PostgreSQL and MongoDB**, and I'm currently exploring **Three.js** for 3D web experiences.
+I'm a web developer from Indore who likes building both the interface and the logic behind it — from responsive React frontends to Express APIs and databases. I work with **JavaScript, React, Node.js, PostgreSQL and MongoDB**, and I'm currently exploring **Three.js** for 3D web experiences.
 
 - 📍 Based in **Indore, India**
 - 🧩 Recent work: **PetroCoin** (fuel management platform) and **Vijay Radios** (service backend)
