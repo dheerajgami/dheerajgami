@@ -10,7 +10,7 @@
 
 [Portfolio](https://YOUR-3D-SITE.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dheeraj-gami-7b4956188) · [GitHub](https://github.com/dheerajgami)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=650&lines=Java+%7C+JavaScript+%7C+React+%7C+Node.js;I+build+responsive+frontends+and+reliable+backends;Currently+exploring+3D+on+the+web" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=650&lines=JavaScript+%7C+React+%7C+Node.js;I+build+responsive+frontends+and+reliable+backends;Currently+exploring+3D+on+the+web" alt="Typing animation" />
 
 </div>
 
